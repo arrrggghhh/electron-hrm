@@ -14,7 +14,7 @@ app.on("ready", (): void => {
   mainWindow = new BrowserWindow({
     width: 450,
     height: 300,
-    frame: false,
+    frame: true,
     webPreferences: {
       nodeIntegration: true,
       contextIsolation: false,
